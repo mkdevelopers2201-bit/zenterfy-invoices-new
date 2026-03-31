@@ -1,0 +1,5 @@
+{
+  "name": "SK Enterprise Invoice Generator",
+  "description": "A professional invoice generator with GST calculations, sales register, and print support.",
+  "requestFramePermissions": []
+}
